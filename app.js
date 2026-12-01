@@ -1,7 +1,7 @@
 const datos = [
 
 {
-municipio:"Bucaramanga",
+municipio:"BUCARAMANGA",
 nombre:"Centro de Atención y Diagnóstico de Enfermedades Infecciosas - CDI",
 nivel:"No aplica",
 direccion:"Cra 37 # 51-126",
@@ -11,7 +11,7 @@ antidoto:false
 },
 
 {
-municipio:"Bucaramanga",
+municipio:"BUCARAMANGA",
 nombre:"Los Comuneros Hospital Universitario de Bucaramanga",
 nivel:"Nivel 4",
 direccion:"Cra 27 #30-15",
@@ -21,7 +21,7 @@ antidoto:false
 },
 
 {
-municipio:"Bucaramanga",
+municipio:"BUCARAMANGA",
 nombre:"Clínica de Urgencias de Bucaramanga",
 nivel:"Nivel 4",
 direccion:"Cra 33 #53-27",
@@ -31,7 +31,7 @@ antidoto:true
 },
 
 {
-municipio:"Bucaramanga",
+municipio:"BUCARAMANGA",
 nombre:"Ambulancia Rescate 467",
 nivel:"No aplica",
 direccion:"Cra 30 #59-38",
@@ -41,7 +41,7 @@ antidoto:false
 },
 
 {
-municipio:"Bucaramanga",
+municipio:"BUCARAMANGA",
 nombre:"Centro Médico Quirúrgico La Riviera",
 nivel:"Nivel 2",
 direccion:"CLL 51 #38-53",
@@ -51,7 +51,7 @@ antidoto:false
 },
 
 {
-municipio:"Floridablanca",
+municipio:"FLORIDABLANCA",
 nombre:"Fundación Cardiovascular de Colombia",
 nivel:"Nivel 4",
 direccion:"CLL 155A #23-58",
@@ -61,7 +61,7 @@ antidoto:false
 },
 
 {
-municipio:"Floridablanca",
+municipio:"FLORIDABLANCA",
 nombre:"FOSCAL",
 nivel:"Nivel 4",
 direccion:"Autopista Floridablanca",
@@ -71,7 +71,7 @@ antidoto:true
 },
 
 {
-municipio:"Floridablanca",
+municipio:"FLORIDABLANCA",
 nombre:"FUNDACION FOSUNAB",
 nivel:"Nivel 4",
 direccion:"CLL 158 # 20 95",
@@ -357,3 +357,19 @@ modal.addEventListener("click", (e) => {
     }
 
 });
+
+if ("serviceWorker" in navigator) {
+
+    window.addEventListener("load", () => {
+
+        navigator.serviceWorker
+            .register("service-worker.js")
+            .then(() => {
+
+                console.log("Service Worker registrado");
+
+            });
+
+    });
+
+}

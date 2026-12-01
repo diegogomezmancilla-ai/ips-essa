@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPS ESSA</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" class="logo">
+    <h1>🏥 IPS ESSA</h1>
+    <p>Directorio de atención médica</p>
+</header>
+
+<div id="contadorIPS"></div>
+
+<section class="busqueda">
+
+    <input
+        type="text"
+        id="txtBuscar"
+        placeholder="Buscar IPS o Municipio">
+
+    <select id="cmbMunicipio">
+        <option value="">Todos los municipios</option>
+    </select>
+
+</section>
+
+<section class="filtros">
+
+    <button onclick="mostrarTodas()">
+        🏥 Todas
+    </button>
+
+    <button onclick="filtrarAntidoto()">
+        🐍 Suero Antiofídico
+    </button>
+
+</section>
+
+<section id="contenedorIPS">
+
+</section>
+
+<button id="btnEmergencia">
+    🚨 Emergencia
+</button>
+
+<div id="modalEmergencia" class="modal">
+
+    <div class="modal-contenido">
+
+        <div class="modal-titulo">
+            🚨 Líneas de Emergencias
+        </div>
+
+        <div class="emergencia-item">
+            <span>👮 Policía Nacional</span>
+            <a href="tel:123">123</a>
+        </div>
+
+        <div class="emergencia-item">
+            <span>🚑 Ambulancia</span>
+            <a href="tel:125">125</a>
+        </div>
+
+        <div class="emergencia-item">
+            <span>🔥 Bomberos</span>
+            <a href="tel:119">119</a>
+        </div>
+
+        <div class="emergencia-item">
+            <span>⛑️ Defensa Civil</span>
+            <a href="tel:144">144</a>
+        </div>
+
+        <div class="emergencia-item">
+            <span>✚ Cruz Roja</span>
+            <a href="tel:132">132</a>
+        </div>
+
+        <div class="emergencia-item">
+            <span>✚ ARL COLMENA</span>
+            <a href="tel:#833">#833</a>
+        </div>
+
+        <button id="cerrarModal">
+            Cerrar
+        </button>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
+
+Uso exclusivo informativo para trabajadores ESSA.

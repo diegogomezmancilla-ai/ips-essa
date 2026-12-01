@@ -1,0 +1,277 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    padding-bottom:100px;
+}
+
+header{
+    background:linear-gradient(135deg,#003366,#0B4EA2);
+    color:white;
+    padding:30px 20px;
+    text-align:center;
+    border-bottom-left-radius:25px;
+    border-bottom-right-radius:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+
+.municipio{
+    color:#0B4EA2;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.logo{
+    width:120px;
+    margin-bottom:12px;
+}
+
+.contador{
+    margin:15px;
+    text-align:center;
+    background:white;
+    padding:10px;
+    border-radius:12px;
+    font-weight:bold;
+    color:#003366;
+}
+
+.nivel{
+    display:inline-block;
+    margin:8px 0;
+    background:#003366;
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+header h1{
+    font-size:28px;
+}
+
+header p{
+    margin-top:5px;
+    opacity:.9;
+}
+
+.busqueda{
+    padding:15px;
+}
+
+input,select{
+    width:100%;
+    padding:14px;
+    margin-bottom:10px;
+    border-radius:12px;
+    border:none;
+    background:white;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+}
+
+.filtros{
+    display:flex;
+    gap:10px;
+    padding:0 15px 15px;
+}
+
+.filtros button{
+    flex:1;
+    border:none;
+    border-radius:12px;
+    padding:12px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.filtros button:first-child{
+    background:#0B4EA2;
+    color:white;
+}
+
+.filtros button:last-child{
+    background:#FFC107;
+}
+
+.card{
+    background:white;
+    margin:12px;
+    border-radius:20px;
+    padding:18px;
+    box-shadow:0 4px 15px rgba(0,0,0,.12);
+    transition:0.2s;
+}
+
+.card:hover{
+    transform:translateY(-3px);
+}
+
+.card h2{
+    color:#003366;
+    margin-bottom:8px;
+    font-size:18px;
+    line-height:1.3;
+}
+
+.info{
+    margin-bottom:6px;
+    color:#555;
+}
+
+.badge.antidoto{
+    background:#ff9800;
+    color:white;
+    font-weight:bold;
+    padding:6px 12px;
+    border-radius:10px;
+}
+
+.antidoto{
+    background:#ff9800;
+}
+
+.botones{
+    margin-top:15px;
+    display:flex;
+    gap:8px;
+}
+
+.botones a{
+    text-decoration:none;
+    width:100%;
+    text-align:center;
+    padding:12px;
+    border-radius:12px;
+    color:white;
+    font-weight:bold;
+}
+
+.mapa{
+    background:#2196F3;
+}
+
+.llamar{
+    background:#4CAF50;
+}
+
+#btnEmergencia{
+    position:fixed;
+
+    left:15px;
+    right:15px;
+
+    bottom:15px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#e53935;
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.3);
+
+    z-index:999;
+}
+
+.encabezado-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:10px;
+}
+
+.encabezado-card h2{
+    flex:1;
+}
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.6);
+    z-index:9999;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+}
+
+.modal-contenido{
+    width:100%;
+    max-width:400px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.modal-titulo{
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    color:#e53935;
+    margin-bottom:20px;
+}
+
+.emergencia-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:12px 0;
+
+    border-bottom:1px solid #eee;
+}
+
+.emergencia-item a{
+    background:#e53935;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:8px 16px;
+
+    border-radius:20px;
+
+    font-weight:bold;
+}
+
+#cerrarModal{
+    width:100%;
+
+    margin-top:20px;
+
+    border:none;
+
+    background:#003366;
+
+    color:white;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+}

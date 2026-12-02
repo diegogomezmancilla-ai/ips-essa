@@ -290,42 +290,23 @@ pintar(datos);
 }
 
 document
-.getElementById("txtBuscar")
-.addEventListener("keyup",buscar);
-
-document
 .getElementById("cmbMunicipio")
 .addEventListener("change",buscar);
 
 function buscar(){
 
-const texto =
-document
-.getElementById("txtBuscar")
-.value
-.toLowerCase();
+    const municipio =
+    document.getElementById("cmbMunicipio").value;
 
-const municipio =
-document
-.getElementById("cmbMunicipio")
-.value;
+    const resultado =
+    datos.filter(x =>
 
-const resultado =
-datos.filter(x=>
+        municipio === "" ||
+        x.municipio === municipio
 
-(x.nombre.toLowerCase().includes(texto)
-||
-x.municipio.toLowerCase().includes(texto))
+    );
 
-&&
-
-(municipio === ""
-||
-x.municipio === municipio)
-
-);
-
-pintar(resultado);
+    pintar(resultado);
 
 }
 

@@ -28,8 +28,9 @@ header{
 }
 
 .logo{
+    margin-top:2px;
     width:150px;
-    margin-bottom:4px;
+    margin-bottom:2px;
 }
 
 .contador{
@@ -62,6 +63,7 @@ header p{
     letter-spacing:-1px;
     text-shadow:0 4px 12px rgba(0,0,0,.25);
     margin-top:-5px;
+    margin-bottom:-5px;
 }
 
 header p span{

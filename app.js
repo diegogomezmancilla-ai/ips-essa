@@ -235,7 +235,7 @@ contenedor.innerHTML += `
 </div>
 
 <div class="municipio">
-📍 ${item.municipio}
+${item.municipio}
 </div>
 
 <div class="info">
@@ -261,7 +261,7 @@ ${item.antidoto
 class="mapa"
 target="_blank"
 href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.nombre + ' ' + item.municipio)}">
-📍 Mapa
+Mapa
 </a>
 
 

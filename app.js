@@ -4,8 +4,8 @@ const datos = [
 municipio:"BUCARAMANGA",
 nombre:"Centro de Atención y Diagnóstico de Enfermedades Infecciosas - CDI",
 nivel:"No aplica",
-direccion:"Cra 37 # 51-126",
-horario:"Lunes a Viernes 6:45 a 12 y 2 a 6 PM, Sábado 8 a 12",
+direccion:"Carrera 37 # 51-126",
+horario:"Lunes a Viernes 6:45am a 12:00pm y 2:00pm a 6:00pm, Sábado 8am a 12pm",
 observacion:"Atención Riesgo Biológico",
 antidoto:false
 },
@@ -14,7 +14,7 @@ antidoto:false
 municipio:"BUCARAMANGA",
 nombre:"Los Comuneros Hospital Universitario de Bucaramanga",
 nivel:"Nivel 4",
-direccion:"Cra 27 #30-15",
+direccion:"Carrera 27 # 30-15",
 horario:"24 Horas",
 observacion:"IPS Hospitalaria Urgencias",
 antidoto:false
@@ -24,7 +24,7 @@ antidoto:false
 municipio:"BUCARAMANGA",
 nombre:"Clínica de Urgencias de Bucaramanga",
 nivel:"Nivel 4",
-direccion:"Cra 33 #53-27",
+direccion:"Carrera 33 # 53-27",
 horario:"24 Horas",
 observacion:"IPS Hospitalaria Urgencias",
 antidoto:true
@@ -34,7 +34,7 @@ antidoto:true
 municipio:"BUCARAMANGA",
 nombre:"Ambulancia Rescate 467",
 nivel:"No aplica",
-direccion:"Cra 30 #59-38",
+direccion:"Carrera 30 # 59-38",
 horario:"24 Horas",
 observacion:"Ambulancias",
 antidoto:false
@@ -44,8 +44,8 @@ antidoto:false
 municipio:"BUCARAMANGA",
 nombre:"Centro Médico Quirúrgico La Riviera",
 nivel:"Nivel 2",
-direccion:"CLL 51 #38-53",
-horario:"Lunes a Sábado 9 AM - 8 PM",
+direccion:"Calle 51 # 38-53",
+horario:"Lunes a Sábado 9:00am - 8:00pm",
 observacion:"Consulta Externa Prioritaria y Rehabilitación",
 antidoto:false
 },
@@ -54,7 +54,7 @@ antidoto:false
 municipio:"FLORIDABLANCA",
 nombre:"Fundación Cardiovascular de Colombia",
 nivel:"Nivel 4",
-direccion:"CLL 155A #23-58",
+direccion:"Calle 155A # 23-58",
 horario:"24 Horas",
 observacion:"IPS Hospitalaria",
 antidoto:false
@@ -74,7 +74,7 @@ antidoto:true
 municipio:"FLORIDABLANCA",
 nombre:"FUNDACION FOSUNAB",
 nivel:"Nivel 4",
-direccion:"CLL 158 # 20 95",
+direccion:"Calle 158 # 20-95",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA -URGENCIAS",
 antidoto:false
@@ -84,7 +84,7 @@ antidoto:false
 municipio:"BARRANCABERMEJA",
 nombre:"CLINICA SAN JOSE SAS",
 nivel:"Nivel 4",
-direccion:"CLL 47 # 28 - 15",
+direccion:"Calle 47 # 28-15",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA",
 antidoto:true
@@ -94,7 +94,7 @@ antidoto:true
 municipio:"BARRANCABERMEJA",
 nombre:"UNIDAD CLINICA SAN NICOLAS",
 nivel:"Nivel 2",
-direccion:"CLL 47 # 28 - 72",
+direccion:"Calle 47 # 28-72",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA - URGENCIAS",
 antidoto:false
@@ -104,8 +104,8 @@ antidoto:false
 municipio:"BARRANCABERMEJA",
 nombre:"CENTRO MEDICO QUIRURGICO LA RIVERA",
 nivel:"Nivel 2",
-direccion:"CRA 25 # 44 - 50 RECREO",
-horario:"LUNES A SABADO 9 AM A 8 PM, DOMINGO 7 AM A 5 PM",
+direccion:"Carrera 25 # 44 - 50 RECREO",
+horario:"Lunes a Sábado 9:00am A 8:00pm, Domingo 7:00am A 5:00pm",
 observacion:"CONSULTA EXTERNA, PRIORITARIA Y REHABILITACION",
 antidoto:false
 }, 
@@ -114,7 +114,7 @@ antidoto:false
 municipio:"SOCORRO",
 nombre:"E.S.E. HOSPITAL REGIONAL MANUELA BELTRAN",
 nivel:"Nivel 3",
-direccion:"CRA 16 # 9 - 53",
+direccion:"Carrera 16 # 9-53",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA - URGENCIAS",
 antidoto:true
@@ -124,7 +124,7 @@ antidoto:true
 municipio:"BARBOSA",
 nombre:"HOSPITAL INTEGRADO SAN BERNARDO",
 nivel:"Nivel 1",
-direccion:"CRA 9 # 15 - 44",
+direccion:"Carrera 9 # 15-44",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA - URGENCIAS",
 antidoto:false
@@ -134,7 +134,7 @@ antidoto:false
 municipio:"MALAGA",
 nombre:"E.S.E. HOSPITAL REGIONAL GARCIA ROVIRA",
 nivel:"Nivel 2",
-direccion:"CRA 7 # 15 - 80",
+direccion:"Carrera 7 # 15-80",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA - URGENCIAS",
 antidoto:false
@@ -144,7 +144,7 @@ antidoto:false
 municipio:"SABANA DE TORRES",
 nombre:"HOSPITAL INTEGRADO SABANA DE TORRES",
 nivel:"Nivel 2",
-direccion:"CLL 14 # 9-50 BARRIO CARVAJAL",
+direccion:"Calle 14 # 9-50 Barrio Carvajal",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA - URGENCIAS",
 antidoto:false
@@ -154,7 +154,7 @@ antidoto:false
 municipio:"PUERTO WILCHES",
 nombre:"HOSPITAL EDMUNDO GERMAN ARIAS DUARTE",
 nivel:"Nivel 2",
-direccion:"CRA 3 # 2-56 BARRIO CENTRO",
+direccion:"Carrera 3 # 2-56 Barrio Centro",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA - URGENCIAS",
 antidoto:false
@@ -164,7 +164,7 @@ antidoto:false
 municipio:"SAN ALBERTO",
 nombre:"HOSPITAL LAZARO ALFONSO HERNANDEZ LARA",
 nivel:"Nivel 1",
-direccion:"CLL 2 # 6B-40",
+direccion:"Calle 2 # 6B-40",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA - URGENCIAS",
 antidoto:false
@@ -174,7 +174,7 @@ antidoto:false
 municipio:"AGUACHICA",
 nombre:"CLINICA DE ESPECIALISTAS MARIA AUXILIADORA",
 nivel:"Nivel 3",
-direccion:"CLL 5 # 32-07",
+direccion:"Calle 5 # 32-07",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA - URGENCIAS",
 antidoto:true
@@ -184,7 +184,7 @@ antidoto:true
 municipio:"AGUACHICA",
 nombre:"HOSPITAL REGIONAL AGUACHICA JOSE DAVID PADILLA",
 nivel:"Nivel 1",
-direccion:"CLL 5 # 30A-56",
+direccion:"Calle 5 # 30A-56",
 horario:"24 Horas",
 observacion:"IPS HOSPITALARIA - URGENCIAS",
 antidoto:false

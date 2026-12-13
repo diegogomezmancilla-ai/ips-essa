@@ -1,7 +1,7 @@
 const datos = [
 
 {
-municipio:"DIEGO ARMANDO GOMEZ MANCILLA",
+municipio:"BUCARAMANGA",
 nombre:"Centro de Atención y Diagnóstico de Enfermedades Infecciosas - CDI",
 nivel:"No aplica",
 direccion:"Carrera 37 # 51-126",
@@ -11,7 +11,7 @@ antidoto:false
 },
 
 {
-municipio:"diEGO ARAMANDO gomez nacilla",
+municipio:"BUCARAMANGA",
 nombre:"Los Comuneros Hospital Universitario de Bucaramanga",
 nivel:"Nivel 4",
 direccion:"Carrera 27 # 30-15",
@@ -21,7 +21,7 @@ antidoto:false
 },
 
 {
-municipio:"version prueba final",
+municipio:"BUCARAMANGA",
 nombre:"Clínica de Urgencias de Bucaramanga",
 nivel:"Nivel 4",
 direccion:"Carrera 33 # 53-27",

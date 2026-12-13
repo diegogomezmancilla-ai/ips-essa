@@ -6,9 +6,9 @@ const urlsToCache = [
     "./styles.css",
     "./app.js",
     "./manifest.json",
-    "./logo.png",
-    "./logo-192.png",
-    "./logo-512.png"
+    "./logoApp.png",
+    "./logoStart.png",
+    "./logoRun.png"
 ];
 
 // INSTALAR SERVICE WORKER

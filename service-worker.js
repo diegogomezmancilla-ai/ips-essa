@@ -38,11 +38,13 @@ self.addEventListener("fetch", event => {
 
     if (event.request.method !== "GET") return;
 
-    // Solo gestionar solicitudes de nuestra aplicación
-    if (new URL(event.request.url).origin !== self.location.origin) return;
+    const url = new URL(event.request.url);
+
+    // Solo archivos de nuestra aplicación
+    if (url.origin !== self.location.origin) return;
 
     event.respondWith(
-        fetch(event.request)
+        fetch(event.request, { cache: "no-cache" })
             .then(response => {
 
                 if (response.ok) {
@@ -50,13 +52,21 @@ self.addEventListener("fetch", event => {
 
                     event.waitUntil(
                         caches.open(CACHE_NAME)
-                            .then(cache => cache.put(event.request, copia))
+                            .then(cache =>
+                                cache.put(event.request, copia)
+                            )
                     );
                 }
 
                 return response;
             })
-            .catch(() => caches.match(event.request))
+            .catch(async () => {
+                const respuesta = await caches.match(event.request);
+
+                if (respuesta) return respuesta;
+
+                return Response.error();
+            })
     );
 });
 

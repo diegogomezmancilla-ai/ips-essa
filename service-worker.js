@@ -1,4 +1,4 @@
-const CACHE_NAME = "ips-essa-v3";
+const CACHE_NAME = "ips-essa-v4";
 
 const urlsToCache = [
     "./",

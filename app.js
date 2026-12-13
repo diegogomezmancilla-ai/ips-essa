@@ -1,7 +1,7 @@
 const datos = [
 
 {
-municipio:"BUCARAMANGA",
+municipio:"DIEGO ARMANDO GOMEZ MANCILLA",
 nombre:"Centro de Atención y Diagnóstico de Enfermedades Infecciosas - CDI",
 nivel:"No aplica",
 direccion:"Carrera 37 # 51-126",

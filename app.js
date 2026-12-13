@@ -11,7 +11,7 @@ antidoto:false
 },
 
 {
-municipio:"BUCARAMANGA",
+municipio:"diEGO ARAMANDO gomez nacilla",
 nombre:"Los Comuneros Hospital Universitario de Bucaramanga",
 nivel:"Nivel 4",
 direccion:"Carrera 27 # 30-15",

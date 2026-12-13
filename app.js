@@ -358,3 +358,36 @@ if ("serviceWorker" in navigator) {
         }
     });
 }
+
+// ACTUALIZAR LOGO AL ABRIR LA APLICACIÓN
+async function actualizarLogoRun() {
+
+  const logo = document.getElementById("logoRun");
+
+  if (!logo || !navigator.onLine) return;
+
+  try {
+
+    const respuesta = await fetch("./logoRun.png", {
+      cache: "no-cache"
+    });
+
+    if (!respuesta.ok) return;
+
+    const imagen = await respuesta.blob();
+    const nuevaURL = URL.createObjectURL(imagen);
+
+    logo.onload = () => URL.revokeObjectURL(nuevaURL);
+    logo.src = nuevaURL;
+
+    console.log("Logo actualizado correctamente");
+
+  } catch (error) {
+
+    console.log("Se mantiene el logo almacenado");
+
+  }
+
+}
+
+window.addEventListener("load", actualizarLogoRun);

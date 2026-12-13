@@ -9,12 +9,12 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "logo-192.png",
+      "src": "logoApp.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "logo-512.png",
+      "src": "logoStart.png",
       "sizes": "512x512",
       "type": "image/png"
     }

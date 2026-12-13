@@ -340,17 +340,21 @@ modal.addEventListener("click", (e) => {
 });
 
 if ("serviceWorker" in navigator) {
+    window.addEventListener("load", async () => {
+        try {
+            const registro = await navigator.serviceWorker.register(
+                "./service-worker.js",
+                { updateViaCache: "none" }
+            );
 
-    window.addEventListener("load", () => {
+            console.log("Service Worker registrado");
 
-        navigator.serviceWorker
-            .register("service-worker.js")
-            .then(() => {
+            await registro.update();
 
-                console.log("Service Worker registrado");
+            console.log("Actualizaciones verificadas");
 
-            });
-
+        } catch (error) {
+            console.error("Error en Service Worker:", error);
+        }
     });
-
 }

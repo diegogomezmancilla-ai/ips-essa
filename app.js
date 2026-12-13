@@ -21,7 +21,7 @@ antidoto:false
 },
 
 {
-municipio:"BUCARAMANGA",
+municipio:"PRUEBA DE ACTUALIZACIÓN",
 nombre:"Clínica de Urgencias de Bucaramanga",
 nivel:"Nivel 4",
 direccion:"Carrera 33 # 53-27",
